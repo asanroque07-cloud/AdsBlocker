@@ -1,0 +1,7 @@
+# Local build tools and caches
+.tools/
+.cache/
+build/
+*.iml
+.idea/
+.DS_Store

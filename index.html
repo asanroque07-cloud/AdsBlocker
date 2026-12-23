@@ -1,1 +1,262 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AdVoid — Block ads. Keep your peace.</title>
+  <meta name="description" content="AdVoid is an Android ad blocker that filters ads and trackers on your device. No root. No account. No remote VPN. Download the APK.">
+  <meta name="theme-color" content="#050805">
+  <meta property="og:title" content="AdVoid — Block ads. Keep your peace.">
+  <meta property="og:description" content="A private, on-device DNS ad blocker for Android. No root. No account. No remote VPN.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/icons/icon-512.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/icons/favicon-32.png">
+  <link rel="icon" type="image/png" sizes="64x64" href="assets/icons/favicon-64.png">
+  <link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
+  <link rel="preload" href="assets/fonts/RussoOne-Regular.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="preload" href="assets/fonts/JetBrainsMono-Regular.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="page-grid" aria-hidden="true"></div>
 
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="AdVoid home">
+        <img src="assets/logo.svg" alt="" width="40" height="40">
+        <span class="brand-copy">
+          <strong>ADVOID</strong>
+          <small>AD BLOCKER</small>
+        </span>
+      </a>
+      <nav class="site-nav" aria-label="Main">
+        <a href="#how">How it works</a>
+        <a href="#features">Features</a>
+      </nav>
+      <a class="btn btn-small btn-primary" href="#install">GET THE APP</a>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero container" id="top">
+      <div class="hero-copy">
+        <p class="kicker"><span class="pulse" aria-hidden="true"></span> ON-DEVICE AD BLOCKING · NO ROOT</p>
+        <h1>YOUR PHONE.<br><span class="accent">YOUR PEACE.</span></h1>
+        <p class="lede">AdVoid blocks ads and trackers inside your apps with a private DNS filter that runs only on your phone. No root. No account. No browsing history leaves your device.</p>
+
+        <div class="cta-row">
+          <a class="btn btn-primary btn-large" href="downloads/advvoid.apk" download="AdVoid.apk" data-install>
+            <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M12 3v12m0 0 5-5m-5 5-5-5M5 20h14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            INSTALL THE APP
+          </a>
+          <a class="btn btn-ghost btn-large" href="#how">SEE HOW IT WORKS</a>
+        </div>
+
+        <p class="install-note">
+          <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><rect x="6" y="2.5" width="12" height="19" rx="2.5" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M10 18.5h4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+          <span><strong>Android 8.0+ · APK · 1.0 MB.</strong> Tap the download, open the file, and allow installs from this source. For full blocking, set Private DNS to Off or Automatic.</span>
+        </p>
+
+        <ul class="trust-row" aria-label="Highlights">
+          <li>NO ROOT</li>
+          <li>NO ACCOUNT</li>
+          <li>NO REMOTE VPN</li>
+        </ul>
+      </div>
+
+      <div class="hero-visual">
+        <div class="phone-stage">
+          <div class="phone-glow" aria-hidden="true"></div>
+          <div class="phone-orbit" aria-hidden="true"></div>
+
+          <div class="phone" role="img" aria-label="Preview of the AdVoid app showing protection active, 12,480 ads blocked, and a recent block log.">
+            <div class="phone-notch" aria-hidden="true"></div>
+            <div class="phone-screen">
+              <div class="mock-status" aria-hidden="true">
+                <span>9:41</span>
+                <span class="mock-signal">5G <i></i><i></i><i></i><b></b></span>
+              </div>
+
+              <div class="mock-top">
+                <img src="assets/logo.svg" alt="" width="32" height="32">
+                <div class="mock-brand">
+                  <strong>ADVOID</strong>
+                  <small>AD BLOCKER</small>
+                </div>
+                <span class="mock-live"><i></i> LIVE</span>
+              </div>
+
+              <div class="mock-hero">
+                <div class="mock-kicker">PROTECTION ACTIVE</div>
+                <div class="mock-title">YOU'RE<br>PROTECTED.</div>
+                <div class="mock-sub">Ads and trackers are blocked across your apps.</div>
+                <div class="mock-btn">PAUSE PROTECTION</div>
+              </div>
+
+              <div class="mock-stats">
+                <div><b>12,480</b><small>ADS BLOCKED</small></div>
+                <div><b>21,306</b><small>LOOKUPS</small></div>
+                <div><b>58%</b><small>BLOCK RATE</small></div>
+              </div>
+
+              <div class="mock-card">
+                <div class="mock-card-head">RECENTLY BLOCKED <span>LIVE LOG</span></div>
+                <div class="mock-row"><i></i><span>ad.doubleclick.net</span><small>now</small></div>
+                <div class="mock-row"><i></i><span>pixel.tracker.example</span><small>2m ago</small></div>
+                <div class="mock-row"><i></i><span>telemetry.app.net</span><small>5m ago</small></div>
+                <div class="mock-row"><i></i><span>ads.videonet.io</span><small>8m ago</small></div>
+              </div>
+
+              <div class="mock-card mock-list">
+                <span class="mock-card-head">BLOCKLIST</span>
+                <b>91,974 ad &amp; tracker domains</b>
+                <small>Built-in list · Local DNS filter</small>
+              </div>
+
+              <div class="mock-card mock-rules">
+                <span class="mock-card-head">YOUR RULES</span>
+                <div class="mock-rule"><span><em>ALLOW</em>safe.example.com</span><b>×</b></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="float-card float-a" aria-hidden="true">
+            <span class="float-icon"><i></i></span>
+            <span><strong>Tracker blocked</strong><small>ad.doubleclick.net</small></span>
+          </div>
+          <div class="float-card float-b" aria-hidden="true">
+            <span class="float-icon"><i></i></span>
+            <span><strong>Stays on your phone</strong><small>0 bytes sent to us</small></span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="how">
+      <div class="container">
+        <div class="section-head">
+          <p class="kicker">HOW IT WORKS</p>
+          <h2>ONE SWITCH. <span class="accent">ALL APPS.</span></h2>
+          <p class="section-lede">AdVoid puts a tiny DNS filter between your apps and the internet. When an app asks for an ad server, the answer is no. Everything else loads like normal.</p>
+        </div>
+
+        <div class="steps">
+          <article class="step">
+            <span class="step-num">01</span>
+            <h3>INSTALL THE APP</h3>
+            <p>Download AdVoid.apk and open it. Android will ask you to allow installs from your browser. AdVoid needs about 1 MB and Android 8.0 or newer.</p>
+          </article>
+          <article class="step">
+            <span class="step-num">02</span>
+            <h3>ALLOW THE LOCAL VPN</h3>
+            <p>Tap <strong>Start protection</strong> and accept Android's VPN prompt. This lets AdVoid see DNS lookups. It is a local tunnel on your phone, not a connection to a remote VPN.</p>
+          </article>
+          <article class="step">
+            <span class="step-num">03</span>
+            <h3>USE YOUR PHONE</h3>
+            <p>Known ad, tracker, and malware domains stop resolving. Other sites load through your normal connection. Add your own block or allow rules any time.</p>
+          </article>
+        </div>
+
+        <div class="callout">
+          <h3>WHAT THE VPN SLOT DOES</h3>
+          <p>AdVoid adds one route: its own resolver at <code>10.111.222.1</code>. Only DNS questions take that route. Web pages, video, and messages never pass through AdVoid. Allowed names are resolved by Cloudflare, Quad9, or Google Public DNS — whichever answers first — and only the domain name is sent to that resolver.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-tight" id="features">
+      <div class="container">
+        <div class="section-head">
+          <p class="kicker">BUILT FOR QUIET</p>
+          <h2>SMALL APP. <span class="accent">SERIOUS FILTER.</span></h2>
+        </div>
+
+        <div class="features">
+          <article class="feature">
+            <span class="feature-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22"><path d="M12 3 20 6v6c0 4.5-3.3 8.3-8 10-4.7-1.7-8-5.5-8-10V6l8-3Z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path d="m8.5 12 2.4 2.4 4.6-4.8" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+            <h3>BLOCKS ADS IN APPS</h3>
+            <p>Stops requests to major ad networks at the domain level, including banner, interstitial, and video ad servers.</p>
+          </article>
+          <article class="feature">
+            <span class="feature-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22"><path d="M4 12h4l2.2-6 3.6 12 2.2-6h4" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+            <h3>CUTS TRACKERS</h3>
+            <p>Analytics endpoints, crash reporters, and tracking pixels from ad networks no longer resolve.</p>
+          </article>
+          <article class="feature">
+            <span class="feature-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22"><rect x="4.5" y="10" width="15" height="10.5" rx="2.5" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M8 10V7.5a4 4 0 0 1 8 0V10" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/><circle cx="12" cy="15.2" r="1.3" fill="currentColor"/></svg></span>
+            <h3>PRIVATE BY DESIGN</h3>
+            <p>No account, no analytics, and no browsing history stored. Counters and rules stay in the app on your device.</p>
+          </article>
+          <article class="feature">
+            <span class="feature-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22"><path d="M20 12a8 8 0 1 1-2.4-5.7M20 4v5h-5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+            <h3>FRESH LIST, ONE TAP</h3>
+            <p>Ships with 91,974 domains from the StevenBlack hosts list. Tap Update to pull the newest list over HTTPS.</p>
+          </article>
+          <article class="feature">
+            <span class="feature-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22"><path d="M5 7h14M5 17h14" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><circle cx="9" cy="7" r="2.4" fill="#0C140A" stroke="currentColor" stroke-width="1.8"/><circle cx="15" cy="17" r="2.4" fill="#0C140A" stroke="currentColor" stroke-width="1.8"/></svg></span>
+            <h3>YOUR OWN RULES</h3>
+            <p>Block an extra domain or allow one that breaks a site. Each rule covers the domain and all of its subdomains.</p>
+          </article>
+          <article class="feature">
+            <span class="feature-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22"><path d="M13 3 6 13h5l-1 8 8-11h-5l1-7Z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></svg></span>
+            <h3>EASY ON BATTERY</h3>
+            <p>Only DNS lookups go through the filter. Your web traffic uses the normal connection, with no remote server in the middle.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="install">
+      <div class="container">
+        <div class="install-panel">
+          <div class="install-copy">
+            <p class="kicker">GET ADVOID</p>
+            <h2>READY FOR <span class="accent">QUIET?</span></h2>
+            <p>Version 1.0.0 for Android 8.0 and newer. Free to install, with no ads inside the ad blocker.</p>
+            <a class="btn btn-primary btn-large install-main" href="downloads/advvoid.apk" download="AdVoid.apk" data-install>
+              <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M12 3v12m0 0 5-5m-5 5-5-5M5 20h14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              INSTALL THE APP
+            </a>
+            <p class="install-fine">After download: open <strong>AdVoid.apk</strong>, allow installs from your browser if Android asks, then open AdVoid and tap <strong>Start protection</strong>.</p>
+          </div>
+          <dl class="spec-list">
+            <div><dt>FILE</dt><dd>AdVoid.apk</dd></div>
+            <div><dt>SIZE</dt><dd>1.0 MB</dd></div>
+            <div><dt>VERSION</dt><dd>1.0.0</dd></div>
+            <div><dt>REQUIRES</dt><dd>Android 8.0+</dd></div>
+            <div><dt>PACKAGE</dt><dd>com.advvoid.app</dd></div>
+            <div><dt>SIGNING</dt><dd>APK Signature Scheme v2 + v3</dd></div>
+            <div><dt>PRICE</dt><dd>Free</dd></div>
+          </dl>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <img src="assets/logo.svg" alt="" width="34" height="34">
+        <div>
+          <strong>ADVOID</strong>
+          <span>Block ads. Keep your peace.</span>
+        </div>
+      </div>
+      <nav class="footer-nav" aria-label="Footer">
+        <a href="#how">How it works</a>
+        <a href="#features">Features</a>
+        <a href="downloads/advvoid.apk" download="AdVoid.apk">Download APK</a>
+      </nav>
+    </div>
+    <div class="container footer-note">
+      <p>AdVoid filters DNS requests. Ads served from the same domain as the content, and apps that use their own encrypted DNS, may not be blocked. AdVoid is an independent app and is not affiliated with any ad network.</p>
+      <p>© <span data-year>2026</span> AdVoid. Built for Android.</p>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>

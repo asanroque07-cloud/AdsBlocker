@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-labelledby="title desc">
+  <title id="title">AdVoid logo</title>
+  <desc id="desc">A lime rounded tile with a dark shield and a V-shaped cutout.</desc>
+  <defs>
+    <linearGradient id="tile" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#DBFF74"/>
+      <stop offset="0.55" stop-color="#B6F13C"/>
+      <stop offset="1" stop-color="#86D52B"/>
+    </linearGradient>
+    <linearGradient id="shine" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.24"/>
+      <stop offset="0.45" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect x="8" y="8" width="496" height="496" rx="124" fill="url(#tile)"/>
+  <rect x="8" y="8" width="496" height="496" rx="124" fill="url(#shine)"/>
+  <path fill="#061006" fill-rule="evenodd" d="M256 80 L414 140 V260 C414 348 350 407 256 438 C162 407 98 348 98 260 V140 Z M170 164 L256 326 L342 164 L304 148 L256 244 L208 148 Z"/>
+  <circle cx="256" cy="374" r="17" fill="#061006"/>
+</svg>
